@@ -1,0 +1,32 @@
+{
+  "schemaVersion": 1,
+  "id": "voicechatgroupmsg",
+  "version": "1.0.1+1.20.1-unofficial.1",
+  "name": "Simple Voice Chat No Mic (UNOFFICIAL)",
+  "description": "Send a text message to members of your voice chat group in the same dimension.",
+  "authors": [
+    "lukasabbe"
+  ],
+  "contact": {
+    "sources": "https://github.com/JustHari01/VoiceChatGroupMsg-1.20.1-Fabric-Backport",
+    "homepage": "https://modrinth.com/mod/simple-voice-chat-group-msg"
+  },
+  "license": "MIT",
+  "icon": "assets/voicechatgroupmsg/icon.png",
+  "environment": "server",
+  "entrypoints": {
+    "server": [
+      "me.lukasabbe.voicechatgroupmsg.VoiceChatGroupMsg"
+    ],
+    "voicechat": [
+      "me.lukasabbe.voicechatgroupmsg.VoiceChatGroupMsg"
+    ]
+  },
+  "depends": {
+    "fabricloader": ">=0.16.14",
+    "minecraft": "1.20.1",
+    "java": ">=17",
+    "fabric-api": "*",
+    "voicechat": ">=1.20.1-2.6.22"
+  }
+}
