@@ -16,4 +16,3 @@ The backport handles missing connections during startup and checks sender and re
 
 Use JDK 21 with Gradle 8.14.3 and run gradle build. The release JAR in build/libs targets Java 17. The voice chat API is a compile-only dependency.
 
-AI tools assisted with porting, testing, icon design and documentation.
